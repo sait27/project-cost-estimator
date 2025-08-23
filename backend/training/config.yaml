@@ -1,0 +1,38 @@
+# backend/training/config.yaml
+
+data_path: "data/project_data.csv"
+model_dir: "backend/models"
+
+# --- A list of models to compare ---
+models_to_compare:
+  - name: GradientBoosting
+    class: sklearn.ensemble.GradientBoostingRegressor
+    params_tuning:
+      n_estimators: {low: 100, high: 500}
+      learning_rate: {low: 0.01, high: 0.2}
+      max_depth: {low: 3, high: 10}
+
+  - name: RandomForest
+    class: sklearn.ensemble.RandomForestRegressor
+    params_tuning:
+      n_estimators: {low: 100, high: 500}
+      max_depth: {low: 5, high: 20}
+      min_samples_leaf: {low: 2, high: 10}
+      
+  - name: XGBoost
+    class: xgboost.XGBRegressor
+    params_tuning:
+      n_estimators: {low: 100, high: 500}
+      learning_rate: {low: 0.01, high: 0.2}
+      max_depth: {low: 3, high: 10}
+
+# --- Common parameters for all models ---
+common_params:
+  random_state: 42
+
+optuna:
+  n_trials: 25 # Number of trials per model type
+
+mlflow:
+  experiment_name: "Project Cost Estimation Tournament"
+  run_name: "Model Comparison"

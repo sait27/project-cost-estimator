@@ -1,0 +1,301 @@
+project_id,project_type,has_user_auth,has_payments,has_ml_features,has_mobile_app,has_third_party_integrations,has_custom_design,has_realtime_features,has_advanced_security,team_size,duration_weeks,client_industry,complexity_score,final_cost
+1,Web App,1,1,0,0,1,1,1,1,8,21,Technology,6.1,108868
+2,Automation Tool,1,0,0,0,0,0,0,1,3,14,Retail,2.4,45993
+3,AI/ML Platform,1,0,1,0,1,0,0,1,7,20,Healthcare,5.2,260901
+4,Mobile App,0,0,0,1,1,1,0,0,6,17,Real Estate,4,94633
+5,UI/UX Design,1,0,0,0,0,1,0,0,3,15,Consulting,2.2,34276
+6,E-commerce,1,1,1,1,0,1,0,1,8,23,Technology,7.6,273260
+7,Dashboard,1,0,0,0,0,1,1,1,7,16,Manufacturing,4.3,35464
+8,Web App,0,0,0,0,0,1,0,0,3,11,Retail,1.7,23514
+9,Migration Project,0,0,0,1,0,1,0,1,7,15,Retail,4.1,103466
+10,Web App,0,1,1,0,1,1,1,0,8,22,Consulting,6.7,111562
+11,Data Analysis,0,0,1,0,1,1,0,0,6,18,Real Estate,4.5,47016
+12,DevOps Setup,1,1,0,0,1,1,1,0,8,16,Real Estate,5.2,53055
+13,Migration Project,1,1,0,1,0,0,0,1,7,18,Real Estate,4.9,141787
+14,API Development,0,0,0,0,0,0,0,0,1,10,Education,1,17917
+15,API Development,0,0,0,1,0,1,1,0,7,17,Healthcare,4.4,75499
+16,Migration Project,1,0,0,1,1,0,0,0,6,17,Energy,3.8,103860
+17,AI/ML Platform,1,0,1,0,1,0,0,0,6,18,Real Estate,4.3,308136
+18,Migration Project,1,1,0,0,1,0,0,1,7,17,Food Service,4.2,105224
+19,DevOps Setup,1,0,0,0,1,0,1,1,6,16,Real Estate,4.4,45128
+20,AI/ML Platform,1,0,1,0,0,0,0,0,6,14,Energy,3.5,207886
+21,API Development,1,0,0,0,0,1,1,0,5,16,Technology,3.4,65731
+22,Data Analysis,1,1,1,0,1,1,0,0,8,20,Energy,6,60119
+23,Integration Project,0,0,0,0,1,0,0,1,4,12,Consulting,2.7,59587
+24,Database Design,0,1,0,0,0,1,0,0,4,14,Healthcare,2.7,26378
+25,AI/ML Platform,1,0,1,1,1,1,0,1,8,25,Manufacturing,7.4,527702
+26,Automation Tool,1,0,0,0,0,1,0,1,5,13,Retail,3.1,74628
+27,Integration Project,1,1,1,0,1,1,1,1,8,27,Manufacturing,8.1,169019
+28,CRM System,0,1,0,0,1,0,1,0,6,18,Technology,4,199544
+29,Migration Project,1,1,0,0,1,1,0,0,6,18,Energy,4,90110
+30,Data Analysis,1,0,1,0,1,0,0,1,8,16,Manufacturing,5.2,51731
+31,Mobile App,1,1,1,1,1,0,0,0,8,22,Retail,6.8,158334
+32,Dashboard,1,0,0,0,1,0,0,0,4,12,Technology,2.3,15505
+33,Dashboard,0,0,0,0,1,1,0,1,5,15,Food Service,3.4,27711
+34,Dashboard,1,0,0,1,1,1,1,0,8,20,Technology,5.7,49272
+35,Dashboard,0,1,0,0,1,1,0,0,6,14,Food Service,3.5,29548
+36,AI/ML Platform,1,0,1,0,0,1,1,0,8,20,Healthcare,5.4,347886
+37,AI/ML Platform,0,0,1,0,0,0,0,0,5,12,Healthcare,3,149701
+38,UI/UX Design,1,0,0,1,1,0,0,0,5,16,Food Service,3.8,48423
+39,API Development,0,0,0,0,1,0,1,0,4,16,Finance,3,61450
+40,API Development,1,0,0,0,1,1,0,0,5,15,Technology,3,49703
+41,Database Design,1,0,1,1,1,0,0,0,8,21,Food Service,5.8,58382
+42,E-commerce,1,0,0,1,0,0,0,1,5,17,Manufacturing,3.9,149764
+43,Integration Project,0,1,0,1,1,1,0,0,7,18,Consulting,5,91427
+44,Migration Project,1,0,1,1,1,0,0,0,8,19,Healthcare,5.8,152231
+45,Automation Tool,1,0,0,0,0,0,1,0,5,12,Energy,2.7,67624
+46,Database Design,1,0,0,0,0,1,0,1,4,16,Healthcare,3.1,34987
+47,Mobile App,0,0,0,1,1,0,0,1,7,15,Real Estate,4.2,121012
+48,API Development,1,0,0,0,1,0,1,0,5,17,Technology,3.5,60247
+49,Web App,0,1,0,0,0,1,0,0,4,13,Technology,2.7,37627
+50,Web App,1,1,0,0,0,1,0,1,6,17,Retail,4.1,59287
+51,Database Design,1,0,1,0,0,1,0,1,8,17,Technology,5.1,63479
+52,Web App,0,0,0,0,0,1,0,1,4,13,Finance,2.6,32050
+53,AI/ML Platform,1,0,1,0,1,1,0,0,7,17,Real Estate,5,323985
+54,DevOps Setup,1,0,0,0,1,0,1,1,6,18,Education,4.4,52611
+55,Mobile App,1,1,0,1,0,1,0,0,8,16,Finance,4.7,132855
+56,Integration Project,0,0,0,0,0,0,1,0,3,15,Technology,2.2,46151
+57,Data Analysis,1,0,1,0,1,0,0,0,7,17,Retail,4.3,60911
+58,UI/UX Design,1,1,0,0,0,1,0,1,7,17,Retail,4.1,65868
+59,E-commerce,1,1,0,1,0,1,0,0,7,17,Food Service,4.7,152500
+60,E-commerce,1,0,0,1,1,0,0,0,5,16,Consulting,3.8,157390
+61,Web App,0,1,1,0,0,0,0,0,6,18,Education,4,69233
+62,Migration Project,1,0,1,0,0,0,0,0,6,16,Real Estate,3.5,104035
+63,UI/UX Design,0,0,0,0,1,1,0,1,6,16,Healthcare,3.4,47662
+64,Database Design,0,0,0,0,1,1,1,0,5,16,Manufacturing,3.7,36936
+65,Web App,1,1,0,1,0,0,0,0,6,17,Manufacturing,4,58221
+66,Data Analysis,1,1,1,0,0,1,1,1,8,23,Food Service,7.3,77537
+67,Migration Project,0,1,0,0,1,1,0,1,7,17,Energy,4.4,104896
+68,AI/ML Platform,1,0,1,1,0,1,1,0,8,23,Food Service,6.9,366847
+69,DevOps Setup,1,1,0,0,1,1,0,0,6,18,Energy,4,32238
+70,Database Design,1,1,0,1,0,1,0,0,7,16,Healthcare,4.7,65245
+71,UI/UX Design,1,0,0,1,0,0,1,0,7,15,Education,4.2,74732
+72,CRM System,1,1,0,0,1,1,1,0,8,18,Finance,5.2,260549
+73,Database Design,1,1,0,0,1,1,0,0,7,15,Real Estate,4,46998
+74,Mobile App,0,0,0,1,0,0,0,0,3,13,Energy,2.5,69052
+75,Automation Tool,0,0,0,1,0,1,0,1,7,15,Manufacturing,4.1,102384
+76,E-commerce,1,1,0,1,1,1,1,0,8,22,Manufacturing,6.7,190109
+77,AI/ML Platform,1,0,1,0,0,1,0,0,7,14,Real Estate,4.2,297657
+78,Mobile App,1,0,0,1,0,1,0,1,6,18,Energy,4.6,99690
+79,AI/ML Platform,1,1,1,0,1,1,0,0,8,19,Food Service,6,349113
+80,Database Design,1,0,1,0,0,1,1,0,8,20,Education,5.4,61301
+81,API Development,1,0,0,0,0,0,0,0,2,13,Finance,1.5,28851
+82,Mobile App,1,1,1,1,0,0,0,0,8,18,Education,6,163847
+83,Integration Project,1,0,0,1,1,0,1,1,8,21,Food Service,5.9,132782
+84,Web App,1,0,0,0,1,1,0,1,5,17,Consulting,3.9,69888
+85,CRM System,1,0,0,1,1,1,0,0,6,18,Food Service,4.5,222496
+86,API Development,1,0,0,0,0,1,0,1,5,15,Technology,3.1,59751
+87,Database Design,1,0,0,0,0,0,0,0,3,10,Healthcare,1.5,20079
+88,E-commerce,1,0,0,1,1,1,0,0,7,16,Retail,4.5,145858
+89,CRM System,0,1,1,0,0,1,0,1,8,18,Consulting,5.6,298501
+90,Database Design,1,0,1,0,1,0,1,0,8,18,Energy,5.5,61583
+91,Web App,1,0,0,1,0,0,0,1,5,15,Finance,3.9,65519
+92,API Development,1,0,0,0,0,1,1,1,6,18,Real Estate,4.3,80323
+93,Automation Tool,1,0,0,1,0,1,1,0,8,16,Real Estate,4.9,105434
+94,API Development,1,1,0,1,0,1,0,1,8,17,Education,5.6,103907
+95,Automation Tool,1,0,0,0,0,0,1,0,5,12,Education,2.7,65658
+96,API Development,1,0,1,0,0,1,0,0,7,15,Manufacturing,4.2,72836
+97,Web App,1,0,0,0,1,1,1,0,7,15,Energy,4.2,54442
+98,Dashboard,0,0,0,1,1,0,0,0,4,18,Finance,3.3,28342
+99,AI/ML Platform,0,0,1,0,1,1,0,0,6,19,Finance,4.5,287439
+100,AI/ML Platform,1,1,1,1,1,0,0,1,8,24,Consulting,7.7,374043
+101,Database Design,1,1,0,1,0,0,1,0,8,18,Healthcare,5.2,70620
+102,Migration Project,1,0,0,0,1,1,0,1,6,14,Consulting,3.9,105145
+103,CRM System,1,0,1,1,1,1,0,0,8,21,Retail,6.5,340541
+104,API Development,1,0,0,0,1,1,1,1,7,17,Healthcare,5.1,83273
+105,Data Analysis,1,0,1,0,0,1,1,1,8,19,Energy,6.3,89979
+106,API Development,0,0,0,1,1,0,0,0,4,15,Finance,3.3,58200
+107,Database Design,1,0,0,0,0,0,1,0,5,12,Education,2.7,33333
+108,Integration Project,0,0,0,0,0,1,0,0,2,13,Food Service,1.7,32368
+109,UI/UX Design,1,0,1,1,0,1,0,0,8,18,Education,5.7,68517
+110,Integration Project,1,0,0,0,0,1,0,1,4,15,Healthcare,3.1,52212
+111,Integration Project,0,1,0,0,1,0,0,1,5,18,Energy,3.7,84256
+112,CRM System,1,0,0,1,1,1,0,0,7,15,Retail,4.5,210513
+113,AI/ML Platform,1,0,1,0,1,0,0,0,7,16,Real Estate,4.3,305718
+114,Mobile App,1,0,0,1,1,1,0,0,6,19,Technology,4.5,95330
+115,Integration Project,0,0,0,1,1,1,0,0,6,18,Consulting,4,91847
+116,Automation Tool,1,1,0,0,0,1,0,1,6,17,Education,4.1,91551
+117,Automation Tool,1,1,0,0,1,1,0,0,6,15,Healthcare,4,92415
+118,API Development,0,0,0,0,1,1,0,0,4,12,Energy,2.5,47216
+119,CRM System,1,1,0,0,0,1,0,0,5,13,Consulting,3.2,162012
+120,Web App,1,0,0,1,1,0,0,0,5,17,Food Service,3.8,55639
+121,Dashboard,0,0,0,0,0,0,0,1,3,10,Finance,1.9,17942
+122,AI/ML Platform,0,0,1,0,0,0,0,0,4,14,Retail,3,160734
+123,Dashboard,1,0,0,0,0,0,0,1,4,13,Energy,2.4,21248
+124,Automation Tool,1,0,0,1,1,1,1,1,8,22,Education,6.6,172451
+125,Web App,0,1,0,1,1,1,0,1,8,18,Retail,5.9,74652
+126,E-commerce,0,0,0,1,0,0,0,1,5,16,Consulting,3.4,95277
+127,API Development,1,1,0,0,0,0,0,0,3,14,Energy,2.5,43167
+128,CRM System,1,0,0,0,0,0,0,0,3,11,Real Estate,1.5,57459
+129,Dashboard,1,1,1,0,0,0,1,1,8,22,Energy,6.6,47305
+130,Integration Project,0,1,0,0,1,0,1,0,6,16,Real Estate,4,66926
+131,Integration Project,1,0,0,0,0,0,0,0,2,12,Consulting,1.5,35777
+132,Dashboard,1,1,1,0,0,0,0,0,6,19,Finance,4.5,35052
+133,AI/ML Platform,1,0,1,1,1,1,1,0,8,25,Retail,7.7,380002
+134,Dashboard,1,1,0,0,0,0,0,1,6,13,Healthcare,3.4,28759
+135,Migration Project,1,0,0,0,0,1,0,0,4,11,Retail,2.2,60310
+136,Mobile App,1,1,0,1,1,0,0,0,8,15,Real Estate,4.8,129157
+137,Data Analysis,1,0,1,0,1,1,0,0,8,18,Consulting,5,67547
+138,Integration Project,1,0,0,0,1,1,0,0,4,17,Real Estate,3,48444
+139,Database Design,1,1,0,1,0,1,0,0,7,16,Finance,4.7,52364
+140,Data Analysis,0,1,1,0,1,1,0,0,8,17,Retail,5.5,57937
+141,E-commerce,1,0,0,1,1,1,1,1,8,21,Manufacturing,6.6,239721
+142,Mobile App,1,0,0,1,1,0,0,1,7,19,Finance,4.7,110287
+143,Data Analysis,0,0,1,0,0,0,0,0,5,14,Finance,3,28952
+144,Mobile App,1,0,0,1,0,1,0,0,6,14,Energy,3.7,95283
+145,Mobile App,1,0,1,1,1,0,0,0,8,21,Education,5.8,153474
+146,Data Analysis,0,0,1,1,1,1,1,0,8,23,Healthcare,7.2,97284
+147,Mobile App,1,0,0,1,1,1,0,0,7,18,Finance,4.5,92751
+148,CRM System,1,1,0,0,0,0,1,1,7,15,Education,4.6,223803
+149,AI/ML Platform,1,1,1,0,1,1,1,1,8,27,Manufacturing,8.1,569433
+150,API Development,1,1,0,0,1,1,0,0,6,17,Technology,4,78082
+151,AI/ML Platform,1,0,1,0,1,0,0,0,6,17,Technology,4.3,207264
+152,Database Design,1,0,1,1,0,1,1,0,8,22,Real Estate,6.9,92761
+153,Data Analysis,1,0,1,0,0,0,0,0,5,14,Finance,3.5,43171
+154,Automation Tool,0,0,0,0,0,1,1,0,4,14,Finance,2.9,69331
+155,Data Analysis,0,0,1,1,1,0,0,1,8,21,Food Service,6.2,67570
+156,DevOps Setup,1,1,0,0,1,0,1,1,8,17,Retail,5.4,57712
+157,Database Design,0,0,0,0,0,0,0,0,1,10,Manufacturing,1,13408
+158,Mobile App,1,0,1,1,0,0,1,0,8,22,Energy,6.2,147150
+159,CRM System,1,0,0,0,1,1,0,0,5,14,Consulting,3,145346
+160,Automation Tool,1,0,0,1,1,0,1,0,8,17,Energy,5,120077
+161,Mobile App,1,1,0,1,0,1,0,0,7,18,Food Service,4.7,107647
+162,Data Analysis,1,1,1,1,1,1,0,1,8,25,Education,8.4,102779
+163,Dashboard,1,0,0,1,1,0,0,0,6,15,Technology,3.8,27010
+164,DevOps Setup,1,1,0,0,0,1,1,0,6,16,Real Estate,4.4,42217
+165,Integration Project,1,0,1,1,1,0,0,1,8,20,Healthcare,6.7,154059
+166,UI/UX Design,1,1,0,1,0,1,0,0,8,16,Manufacturing,4.7,56911
+167,API Development,1,0,1,0,0,0,1,0,7,18,Education,4.7,92790
+168,AI/ML Platform,0,1,1,0,0,1,0,0,8,16,Manufacturing,4.7,238637
+169,AI/ML Platform,1,1,1,0,0,1,1,0,8,20,Education,6.4,376971
+170,Mobile App,1,0,0,1,1,1,0,0,6,17,Food Service,4.5,114550
+171,Data Analysis,1,0,1,0,0,1,0,0,6,18,Energy,4.2,46981
+172,Migration Project,1,0,0,0,0,1,0,0,4,12,Retail,2.2,51111
+173,Mobile App,1,0,1,1,1,1,0,0,8,21,Consulting,6.5,181525
+174,Web App,1,1,0,1,0,1,0,0,7,18,Energy,4.7,60194
+175,Dashboard,1,1,0,0,0,1,0,0,4,15,Finance,3.2,24600
+176,API Development,1,1,1,0,0,0,0,1,8,17,Real Estate,5.4,81171
+177,AI/ML Platform,0,0,1,0,1,0,0,0,5,15,Food Service,3.8,217521
+178,Integration Project,0,1,0,0,1,0,0,1,6,15,Manufacturing,3.7,64420
+179,Migration Project,1,1,0,1,1,1,0,0,8,17,Education,5.5,163961
+180,Mobile App,1,0,0,1,1,0,0,1,8,17,Manufacturing,4.7,137222
+181,Data Analysis,1,0,1,0,0,1,0,0,7,14,Energy,4.2,53624
+182,Data Analysis,1,0,1,0,1,1,1,1,8,22,Finance,7.1,95400
+183,Dashboard,1,0,0,0,1,1,1,1,8,18,Education,5.1,37853
+184,Integration Project,0,0,0,0,0,1,0,0,2,12,Healthcare,1.7,31605
+185,Integration Project,1,1,0,1,0,0,1,0,8,16,Education,5.2,91181
+186,AI/ML Platform,0,0,1,0,1,1,1,0,8,19,Technology,5.7,369333
+187,Automation Tool,1,1,1,1,1,0,0,1,8,23,Consulting,7.7,153936
+188,Mobile App,1,1,0,1,0,0,0,0,7,16,Real Estate,4,117466
+189,DevOps Setup,1,0,0,0,1,0,0,1,5,15,Real Estate,3.2,26378
+190,Dashboard,0,1,0,1,1,1,1,1,8,22,Finance,7.1,66082
+191,Data Analysis,0,0,1,1,0,0,0,0,6,16,Energy,4.5,52556
+192,Web App,0,1,0,0,1,1,0,0,6,15,Manufacturing,3.5,43227
+193,Migration Project,1,0,0,0,1,1,1,0,7,16,Real Estate,4.2,87160
+194,CRM System,1,0,0,1,1,0,1,0,7,19,Retail,5,258142
+195,Database Design,0,1,0,0,1,1,0,0,6,13,Manufacturing,3.5,40120
+196,Integration Project,1,0,0,1,1,1,1,0,8,19,Education,5.7,112916
+197,CRM System,0,0,0,0,0,1,0,1,4,13,Technology,2.6,102181
+198,CRM System,1,1,0,0,0,1,0,0,4,15,Finance,3.2,171381
+199,API Development,1,1,0,1,0,1,0,1,8,19,Healthcare,5.6,99414
+200,Dashboard,1,1,1,0,0,0,0,0,7,17,Food Service,4.5,38975
+201,E-commerce,0,0,1,1,1,1,1,0,8,24,Retail,7.2,284445
+202,Web App,1,0,0,0,1,1,0,1,5,18,Healthcare,3.9,59836
+203,AI/ML Platform,1,0,1,1,1,0,0,1,8,23,Finance,6.7,363640
+204,Automation Tool,1,1,1,0,1,0,1,0,8,23,Real Estate,6.5,139227
+205,Data Analysis,0,1,1,1,0,1,0,1,8,24,Finance,7.1,91816
+206,Data Analysis,1,1,1,0,1,0,1,0,8,22,Finance,6.5,78914
+207,CRM System,1,1,1,0,0,1,0,0,7,17,Finance,5.2,244586
+208,CRM System,1,0,0,0,1,1,0,0,4,15,Finance,3,121870
+209,UI/UX Design,1,1,0,0,1,1,0,1,8,16,Education,4.9,83072
+210,Database Design,0,0,1,0,0,1,0,0,5,18,Healthcare,3.7,52711
+211,UI/UX Design,1,0,0,0,1,0,0,1,5,14,Food Service,3.2,50112
+212,Web App,1,0,0,1,0,0,0,1,6,14,Consulting,3.9,67894
+213,Integration Project,0,1,0,0,0,1,0,0,5,11,Retail,2.7,45492
+214,Database Design,1,1,1,0,0,1,0,0,8,18,Retail,5.2,60316
+215,DevOps Setup,1,0,0,0,0,1,0,1,4,15,Energy,3.1,29629
+216,Dashboard,1,1,0,1,1,0,0,1,8,20,Energy,5.7,49419
+217,Web App,0,1,0,0,0,1,0,1,5,14,Food Service,3.6,50801
+218,Web App,1,0,1,1,1,0,1,1,8,26,Consulting,7.9,101647
+219,Dashboard,0,1,1,0,0,1,0,0,7,17,Real Estate,4.7,33802
+220,AI/ML Platform,1,0,1,0,1,1,0,1,8,19,Healthcare,5.9,403285
+221,Automation Tool,1,0,0,0,1,1,0,1,5,18,Healthcare,3.9,99626
+222,AI/ML Platform,1,1,1,0,1,1,0,0,8,19,Healthcare,6,402567
+223,Dashboard,0,1,1,0,0,1,0,0,7,16,Retail,4.7,36203
+224,Web App,1,0,0,0,1,0,0,1,4,14,Technology,3.2,52536
+225,API Development,0,1,0,1,0,1,0,0,7,17,Consulting,4.2,61114
+226,Data Analysis,1,0,1,0,1,1,0,0,7,19,Consulting,5,50230
+227,Web App,1,1,0,0,1,0,0,1,7,14,Real Estate,4.2,60312
+228,UI/UX Design,1,1,1,1,0,0,0,1,8,21,Manufacturing,6.9,93606
+229,Migration Project,1,1,0,0,0,1,1,1,7,20,Real Estate,5.3,126562
+230,DevOps Setup,1,0,0,1,0,1,0,1,6,17,Finance,4.6,50780
+231,CRM System,1,1,0,1,1,0,0,0,8,15,Technology,4.8,173537
+232,DevOps Setup,0,1,0,0,0,0,0,0,4,13,Real Estate,2,16850
+233,Automation Tool,1,1,0,0,1,0,1,1,8,17,Education,5.4,100507
+234,Dashboard,1,0,1,0,1,1,1,1,8,22,Real Estate,7.1,61761
+235,DevOps Setup,0,1,0,1,0,0,0,1,6,17,Energy,4.4,47347
+236,Dashboard,1,1,0,0,1,0,0,1,6,16,Manufacturing,4.2,27594
+237,Automation Tool,1,0,0,0,0,0,0,0,3,9,Real Estate,1.5,38368
+238,Dashboard,1,0,0,0,0,1,0,0,3,12,Healthcare,2.2,19992
+239,Migration Project,1,1,0,0,0,1,0,1,7,15,Retail,4.1,120112
+240,AI/ML Platform,1,0,1,1,1,0,0,1,8,22,Finance,6.7,450165
+241,Integration Project,1,0,0,1,1,1,0,1,8,19,Healthcare,5.4,122441
+242,Web App,1,0,0,0,1,0,1,0,5,15,Education,3.5,62470
+243,Migration Project,0,0,0,0,1,1,0,0,4,15,Manufacturing,2.5,61947
+244,Mobile App,0,0,1,1,1,1,1,0,8,22,Food Service,7.2,147558
+245,Dashboard,1,1,0,0,0,0,0,0,4,12,Real Estate,2.5,16157
+246,Web App,1,1,0,0,1,1,0,0,7,17,Manufacturing,4,57374
+247,Data Analysis,1,0,1,0,0,1,0,0,7,14,Consulting,4.2,47417
+248,E-commerce,1,1,0,1,1,1,0,0,8,19,Manufacturing,5.5,186893
+249,Automation Tool,1,1,0,0,1,1,0,0,6,15,Retail,4,96043
+250,E-commerce,0,1,0,1,1,0,1,0,8,20,Consulting,5.5,220161
+251,Database Design,1,0,0,0,0,0,1,0,5,11,Manufacturing,2.7,35445
+252,API Development,0,0,0,0,1,0,1,1,5,18,Retail,3.9,71672
+253,Integration Project,0,0,0,1,0,1,0,0,4,14,Real Estate,3.2,51666
+254,AI/ML Platform,0,0,1,0,0,0,1,0,6,16,Education,4.2,229319
+255,Integration Project,0,0,0,0,1,0,0,0,3,11,Retail,1.8,31500
+256,Migration Project,1,0,0,1,1,0,0,0,6,16,Real Estate,3.8,79491
+257,AI/ML Platform,0,1,1,0,0,0,0,0,6,18,Food Service,4,277937
+258,E-commerce,1,1,0,1,1,0,0,1,8,19,Consulting,5.7,225904
+259,Automation Tool,1,0,0,0,0,1,1,1,7,17,Energy,4.3,96889
+260,CRM System,1,1,0,0,0,0,0,0,3,13,Healthcare,2.5,123626
+261,Web App,1,0,0,1,0,1,1,1,8,20,Technology,5.8,97588
+262,UI/UX Design,0,0,0,0,0,0,0,1,2,14,Technology,1.9,32563
+263,CRM System,1,0,0,0,0,1,1,0,5,17,Manufacturing,3.4,166641
+264,AI/ML Platform,1,1,1,0,1,1,1,0,8,23,Consulting,7.2,395513
+265,Mobile App,1,0,0,1,1,1,0,0,6,16,Healthcare,4.5,102552
+266,Automation Tool,1,1,1,0,0,0,0,1,8,17,Education,5.4,120440
+267,Mobile App,1,0,0,1,1,1,0,0,7,15,Real Estate,4.5,123275
+268,UI/UX Design,1,0,0,0,1,0,0,0,3,12,Food Service,2.3,29543
+269,DevOps Setup,1,0,0,1,0,1,1,1,8,19,Education,5.8,67103
+270,DevOps Setup,1,0,0,0,0,1,0,0,3,13,Technology,2.2,22468
+271,Dashboard,1,0,1,0,0,0,0,1,7,18,Real Estate,4.4,34987
+272,E-commerce,0,0,0,1,1,1,0,1,8,15,Retail,4.9,139491
+273,UI/UX Design,1,0,1,0,1,0,0,1,7,17,Consulting,5.2,85317
+274,Integration Project,0,0,0,0,1,1,1,0,5,15,Finance,3.7,75496
+275,DevOps Setup,1,1,0,0,1,1,0,1,7,17,Manufacturing,4.9,53429
+276,Automation Tool,0,0,0,0,0,1,1,0,5,14,Real Estate,2.9,66777
+277,Migration Project,1,1,0,0,0,1,0,0,5,13,Finance,3.2,89922
+278,UI/UX Design,0,0,1,0,1,1,1,0,8,21,Technology,5.7,69946
+279,Mobile App,1,1,1,1,0,1,0,1,8,25,Education,7.6,199644
+280,API Development,1,1,0,1,0,1,0,0,7,19,Energy,4.7,69343
+281,E-commerce,0,0,0,1,0,0,1,1,7,17,Food Service,4.6,150708
+282,DevOps Setup,1,0,0,0,1,1,0,0,4,17,Education,3,35584
+283,AI/ML Platform,1,0,1,0,0,1,0,1,8,19,Retail,5.1,309104
+284,Integration Project,0,0,0,0,1,1,1,0,6,14,Technology,3.7,68949
+285,Data Analysis,1,1,1,1,0,1,0,1,8,24,Manufacturing,7.6,87494
+286,API Development,1,0,0,0,1,1,0,0,4,14,Real Estate,3,44132
+287,DevOps Setup,1,0,0,0,0,0,0,1,4,13,Healthcare,2.4,22393
+288,Automation Tool,1,1,0,1,1,1,1,1,8,24,Real Estate,7.6,164688
+289,E-commerce,1,0,1,1,0,1,0,0,8,19,Real Estate,5.7,187115
+290,UI/UX Design,1,1,0,0,0,1,1,1,8,17,Food Service,5.3,94031
+291,Data Analysis,0,1,1,1,0,1,0,0,8,19,Energy,6.2,67126
+292,Dashboard,1,1,0,0,0,1,0,0,5,16,Real Estate,3.2,22321
+293,Mobile App,1,0,0,1,0,0,0,1,6,15,Education,3.9,85148
+294,Data Analysis,0,0,1,0,1,0,0,0,6,17,Consulting,3.8,38185
+295,Web App,1,0,0,0,0,1,0,0,4,10,Healthcare,2.2,36442
+296,Migration Project,1,0,0,1,1,1,0,1,8,17,Healthcare,5.4,145579
+297,API Development,0,0,0,1,1,0,0,0,4,16,Food Service,3.3,63649
+298,API Development,1,0,0,0,1,1,0,0,4,17,Energy,3,57254
+299,CRM System,1,1,0,1,0,1,1,0,8,21,Energy,5.9,226924
+300,DevOps Setup,1,0,1,0,0,1,0,0,6,16,Consulting,4.2,42848
