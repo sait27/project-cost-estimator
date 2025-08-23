@@ -4,12 +4,7 @@ import numpy as np
 import seaborn as sns
 import matplotlib.pyplot as plt
 import plotly.express as px
-import sys
-import os
 import shap
-
-# Add the project's root directory to the Python path to allow for package-like imports.
-sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), ".")))
 from backend.core.predictor import ModelPredictor
 
 @st.cache_resource
