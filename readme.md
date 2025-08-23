@@ -36,8 +36,8 @@ To run this project locally, please follow these steps.
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repo-url>
-    cd cost-estimator
+    git clone https://github.com/sait27/project-cost-estimator.git
+    cd project-cost-estimator
     ```
 
 2.  **Create and activate a virtual environment:**
